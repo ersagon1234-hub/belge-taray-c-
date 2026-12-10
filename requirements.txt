@@ -1,0 +1,6 @@
+numpy
+pandas
+scipy
+statsmodels
+yfinance
+python-telegram-bot[job-queue]>=21
